@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "touchDesignerBuild": "2025.32460",
+  "scenes": {
+    "SOP": {
+      "file": "td-learn-sop-1.0.0.tox",
+      "bytes": 1958,
+      "sha256": "6c0c85f851a7f305c2071a51754f6b60f59bb9b3a6ad6a09f908a2cbec689b63"
+    },
+    "CHOP": {
+      "file": "td-learn-chop-1.0.0.tox",
+      "bytes": 2270,
+      "sha256": "9e80eeec78fde2dc3c1c2467874c4d7e10f247e97738ad39bbe317ae86cf141d"
+    },
+    "POP": {
+      "file": "td-learn-pop-1.0.0.tox",
+      "bytes": 2014,
+      "sha256": "9a48df0ad907d1b745043b74d109d6b66bccacb62e7d35276932f473c714fb7f"
+    },
+    "TOP": {
+      "file": "td-learn-top-1.0.0.tox",
+      "bytes": 2078,
+      "sha256": "d0f61a64e8105ee45c678ff8e199e8a0a8f4d490dee5c383a3633766890fb6b3"
+    },
+    "DAT": {
+      "file": "td-learn-dat-1.0.0.tox",
+      "bytes": 2702,
+      "sha256": "750270df481c605b6bd2646003ab9816305621fba91c3565efe891a0d530b7a6"
+    },
+    "MAT": {
+      "file": "td-learn-mat-1.0.0.tox",
+      "bytes": 2318,
+      "sha256": "4671347487a90200d2522b47131d7658dab7db4dae13c1468b0f8ed339e40a2e"
+    },
+    "COMP": {
+      "file": "td-learn-comp-1.0.0.tox",
+      "bytes": 5078,
+      "sha256": "39b5a521440535274e64cd4e80af1d16dd2ea306c45add2a9e0276e3ceda2c75"
+    }
+  }
+}
